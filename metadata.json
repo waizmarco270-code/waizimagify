@@ -1,0 +1,5 @@
+{
+  "name": "IMAGIFY",
+  "description": "An AI-powered image editor. Easily upload or drag-and-drop images to apply over 10 different editing options and templates. You can also generate entirely new images from text prompts.",
+  "requestFramePermissions": []
+}
